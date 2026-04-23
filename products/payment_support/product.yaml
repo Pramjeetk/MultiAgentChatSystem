@@ -1,0 +1,3 @@
+display_name: "Payment Related"
+description: "Handles all ride payment disputes including extra cash collected by driver, overcharging, cancellation fee refunds, toll charge disputes, fare breakup explanation, how ride fare is calculated, base fare, peak pricing, and any incorrect amount charged for a completed or cancelled ride."
+agent_type: "payment_flow"

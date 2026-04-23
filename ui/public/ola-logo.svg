@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" fill="none">
+  <!-- Icon: black outer circle -->
+  <circle cx="110" cy="110" r="108" fill="#111111"/>
+  <!-- First white ring -->
+  <circle cx="110" cy="110" r="90" fill="none" stroke="white" stroke-width="5"/>
+  <!-- Second white ring -->
+  <circle cx="110" cy="110" r="72" fill="none" stroke="white" stroke-width="3"/>
+  <!-- Lime centre dot -->
+  <circle cx="110" cy="110" r="48" fill="#C8E832"/>
+  <!-- Highlight on lime dot -->
+  <ellipse cx="95" cy="90" rx="14" ry="10" fill="white" opacity="0.35" transform="rotate(-30 95 90)"/>
+
+  <!-- Wordmark: OLA -->
+  <!-- O -->
+  <text x="240" y="155" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="120" fill="#111111" letter-spacing="-4">OLA</text>
+</svg>

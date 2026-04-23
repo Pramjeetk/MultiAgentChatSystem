@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+*.egg/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+
+# Environment
+.env
+
+# Auto-generated runtime data
+workspace/
+logs/
+
+# Root-level draft/scratch files not needed in repo
+/FareBreakup.md
+/payment_related.md
+
+# Node / UI
+ui/node_modules/
+ui/dist/
+ui/.vite/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,26 @@
+# MultiAgentChatSystem runtime configuration.
+# Priority: env vars > .env > this file > field defaults.
+# All keys map directly to Settings fields (lowercase).
+
+# LLM / Ollama
+ollama_base_url: "http://localhost:11434"
+ollama_model: "mistral"
+llm_timeout: 120.0
+retry_attempts: 3
+retry_backoff: 1.0
+
+# Workspace — base dir; per-product subdirs are created automatically
+workspace_dir: "./workspace"
+
+# Agent ReAct loop
+max_agent_turns: 10
+
+# Session / conversation memory
+max_history_turns: 10       # How many past turns to include in context
+session_persistence: true   # Flush sessions to disk for cross-restart continuity
+
+# Logging
+log_level: "INFO"
+
+# Routing
+routing_max_agents: 3       # Max agents to route to in a single multi-agent call
